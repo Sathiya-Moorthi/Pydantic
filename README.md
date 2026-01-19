@@ -2,10 +2,6 @@
 
 A hands-on, project-based approach to mastering Pydantic v2 for Data Engineering, DevOps, and GenAI use cases.
 
-## Target Audience
-
-Data Analytics & DevOps Engineers transitioning to production-ready Pydantic usage.
-
 ## Prerequisites
 
 - Python 3.10+
